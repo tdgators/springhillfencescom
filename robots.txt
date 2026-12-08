@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://springhillfences.com/sitemap.xml
